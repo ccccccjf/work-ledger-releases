@@ -6,27 +6,24 @@
 
 | 项 | 值 |
 |---|---|
-| 版本 | **v0.4.0** |
-| build | 202611301700 |
+| 版本 | **v0.4.1** |
+| build | 202611301711 |
 | 发布日期 | 2026-11-30 |
-| 安装包 | [`Workbench-0.4.0.dmg`](https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.4.0.dmg)（约 2 MB） |
+| 安装包 | [`Workbench-0.4.1.dmg`](https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.4.1.dmg)（约 2 MB） |
 | 更新源 | `https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/appcast.xml` |
 
 ### 本次更新内容
 
-- 左下角「菜单」补上标题文字，和其它分组卡片一致；打开时按钮高亮；与侧栏二级菜单互斥
-- 资料索引补齐格式：doc（textutil）、pptx（解 slide XML）、xlsx（sharedStrings）；
-  扫描版 PDF 自动走 Vision OCR（前 8 页，中文+英文），不再报「没有抽到文字」
-- 资料中心搜索改为只刷新列表区域，输入框不重建，中文输入法不再掉字、拼音不被吞
-- AI 找资料：没有关键词时提示并聚焦搜索框；检索与摘要分别指定系统提示词，不再用写作助手的人格
-- 顶部搜索改成全局搜索：输入后弹出分组结果（工作项 / 会议 / 资料），带命中片段，
-  点击直接跳到工作项详情、会议详情或资料详情
+- 反馈改为必须先绑定邮箱：没有发信账号时提示并直接带去绑定，不再提供「复制内容」「存成文件」两条退路
+- 反馈不再显示「附带诊断信息」开关，改为一律附带版本与系统信息（不含任何内容正文）
+- 更新弹窗显示这一版的详细更新日志（随 appcast 的 releaseNotes 一起取回，列表形式展示）
+- 版本号改为小步递增：0.4.1 → 0.4.2 … → 0.4.10 之后才进 0.5.0
 
 ---
 
 ## 安装
 
-1. 下载上面的 `Workbench-0.4.0.dmg`
+1. 下载上面的 `Workbench-0.4.1.dmg`
 2. 打开 dmg，把「个人工作台」拖进「应用程序」
 3. 首次打开若提示「无法验证开发者」：右键点应用 → 打开（应用未做 Apple 公证）
 

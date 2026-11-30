@@ -6,23 +6,21 @@
 
 | 项 | 值 |
 |---|---|
-| 版本 | **v0.4.7** |
-| build | 202611301754 |
+| 版本 | **v0.4.8** |
+| build | 202611301755 |
 | 发布日期 | 2026-11-30 |
-| 安装包 | [`Workbench-0.4.7.dmg`](https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.4.7.dmg)（约 2 MB） |
+| 安装包 | [`Workbench-0.4.8.dmg`](https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.4.8.dmg)（约 2 MB） |
 | 更新源 | `https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/appcast.xml` |
 
 ### 本次更新内容
 
-- 新增自动快照：改数据后每 5 分钟在本地留一份完整副本（两份轮转），
-  设置 → 数据管理里能看到快照时间和条目数，一键恢复
-- 快照只存在本机，不联网、不上传
+- 快照读取加容错：本地存储不可用时静默跳过，不影响设置页打开
 
 ---
 
 ## 安装
 
-1. 下载上面的 `Workbench-0.4.7.dmg`
+1. 下载上面的 `Workbench-0.4.8.dmg`
 2. 打开 dmg，把「个人工作台」拖进「应用程序」
 3. 首次打开若提示「无法验证开发者」：右键点应用 → 打开（应用未做 Apple 公证）
 

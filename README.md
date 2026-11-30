@@ -6,21 +6,24 @@
 
 | 项 | 值 |
 |---|---|
-| 版本 | **v0.4.8** |
-| build | 202611301755 |
+| 版本 | **v0.4.9** |
+| build | 202611301804 |
 | 发布日期 | 2026-11-30 |
-| 安装包 | [`Workbench-0.4.8.dmg`](https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.4.8.dmg)（约 2 MB） |
+| 安装包 | [`Workbench-0.4.9.dmg`](https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.4.9.dmg)（约 2 MB） |
 | 更新源 | `https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/appcast.xml` |
 
 ### 本次更新内容
 
-- 快照读取加容错：本地存储不可用时静默跳过，不影响设置页打开
+- 升级迁移重写：从 0.1.x、0.4.4 之前任意版本升上来，分类结果一致，
+  不会因为版本跨度不同而丢分类；旧版手工设过的类别在文件名认不出时仍会保留
+- 迁移时按文件名初判的资料会标「待复核」，打开资料页时自动让模型重读内容再判一次；
+  连续失败 3 次的资料不再自动重试，手动点仍可
 
 ---
 
 ## 安装
 
-1. 下载上面的 `Workbench-0.4.8.dmg`
+1. 下载上面的 `Workbench-0.4.9.dmg`
 2. 打开 dmg，把「个人工作台」拖进「应用程序」
 3. 首次打开若提示「无法验证开发者」：右键点应用 → 打开（应用未做 Apple 公证）
 

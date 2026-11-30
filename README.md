@@ -6,23 +6,24 @@
 
 | 项 | 值 |
 |---|---|
-| 版本 | **v0.3.1** |
-| build | 202611301617 |
+| 版本 | **v0.3.2** |
+| build | 202611301632 |
 | 发布日期 | 2026-11-30 |
-| 安装包 | [`Workbench-0.3.1.dmg`](https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.3.1.dmg)（约 2 MB） |
+| 安装包 | [`Workbench-0.3.2.dmg`](https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.3.2.dmg)（约 2 MB） |
 | 更新源 | `https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/appcast.xml` |
 
 ### 本次更新内容
 
-- 修复「改了界面看不到效果」的根因：WKWebView 缓存了旧的 CSS/JS，之前 0.3.0 的侧栏菜单改动
-  其实已经进包，但被缓存挡住；现在资源地址带版本号，并显式禁用缓存
-- 邮件列表底部「加载更早的邮件」改为居中的文字按钮，去掉外边框
+- 左下角「菜单」浮层与侧栏二级菜单统一规格：同宽（238）、同行高（42）、同字号（14）、
+  同圆角与阴影，位置贴着按钮右侧弹出，不再一大一小
+- 邮件列表默认显示 10 封；每次点「加载更早的邮件」再展开 10 封，
+  列表高度最多约 15 封，超出在列表内滚动，不再把整页撑长
 
 ---
 
 ## 安装
 
-1. 下载上面的 `Workbench-0.3.1.dmg`
+1. 下载上面的 `Workbench-0.3.2.dmg`
 2. 打开 dmg，把「个人工作台」拖进「应用程序」
 3. 首次打开若提示「无法验证开发者」：右键点应用 → 打开（应用未做 Apple 公证）
 

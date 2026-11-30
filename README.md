@@ -6,22 +6,28 @@
 
 | 项 | 值 |
 |---|---|
-| 版本 | **v0.4.11** |
-| build | 202611301831 |
+| 版本 | **v0.4.12** |
+| build | 202611301835 |
 | 发布日期 | 2026-11-30 |
-| 安装包 | [`Workbench-0.4.11.dmg`](https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.4.11.dmg)（约 2 MB） |
+| 安装包 | [`Workbench-0.4.12.dmg`](https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.4.12.dmg)（约 2 MB） |
 | 更新源 | `https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/appcast.xml` |
 
 ### 本次更新内容
 
-- 分类顺序固定：一级按「方案与标书 → 自研产品 → 产品资料 → 外部厂商资料 → 项目文件 …」排，
-  自己建的产品子类紧跟「自研产品」，不会再甩到列表末尾
+- 「自研产品」按公司现有产品线预置 10 个二级：一体化智慧安全运营平台、聆风、玄境、溯源反制、
+  配电通信网、风铃 & 捕蝇草、AI 自动值守、XMOS 数字员工、影壁 RBI、项目型产品
+- 「产品资料」的资料类型补全：产品彩页、技术白皮书、操作手册、产品介绍、销售材料、
+  招标参数、测试报告、解决方案、竞品分析
+- 导入时把所在目录一起纳入识别：从「9、影壁RBI浏览器隔离/…」导入会自动落到「影壁 RBI」，
+  再从正文交给模型复核；用产品目录 139 个文件实测，113 份能同时认出「产品 + 资料类型」
+- 内置分类改为打开时自动补齐，以后新增分类不用单独写迁移
+- 左栏加宽到 210px，分类名过长时悬停可看全称
 
 ---
 
 ## 安装
 
-1. 下载上面的 `Workbench-0.4.11.dmg`
+1. 下载上面的 `Workbench-0.4.12.dmg`
 2. 打开 dmg，把「个人工作台」拖进「应用程序」
 3. 首次打开若提示「无法验证开发者」：右键点应用 → 打开（应用未做 Apple 公证）
 

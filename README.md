@@ -6,21 +6,31 @@
 
 | 项 | 值 |
 |---|---|
-| 版本 | **v0.1.23** |
-| build | 202611301425 |
+| 版本 | **v0.2.0** |
+| build | 202611301451 |
 | 发布日期 | 2026-11-30 |
-| 安装包 | [`Workbench-0.1.23.dmg`](https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.1.23.dmg)（约 2 MB） |
+| 安装包 | [`Workbench-0.2.0.dmg`](https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.2.0.dmg)（约 2 MB） |
 | 更新源 | `https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/appcast.xml` |
 
 ### 本次更新内容
 
-- 设置图标改成线条齿轮，线宽与颜色跟左侧其它图标一致（之前是实心块，偏黑偏重）
+资料中心从「路径索引」改成「售前资料台账」：
+
+- 三栏布局：左分类与到期提醒、中资料列表、右详情；支持置顶、最近打开排序
+- 字段补齐：客户、关联项目、有效期、一句话摘要、正文索引状态
+- 应用内预览：右栏直接显示文件首屏缩略图（PDF/Word/图片都支持），不用打开 Word
+- 全文检索：入库时自动抽取正文（PDF/Word/txt/md/rtf），搜索能命中正文并显示命中片段
+- 版本链：同名资料自动归组（去掉 V3.41 这类版本号），右栏列出历史版本，旧版标归档
+- 到期提醒：资质、授权书填了有效期后，60 天内出现在左栏「即将到期」和今日待办
+- 双向关联：资料 ↔ 工作项，工作项详情能看到引用了哪些资料，资料详情能看到用在哪
+- AI 加持：一键生成摘要与关键要点；搜索框旁「AI 找资料」用一句话描述需求，按语义排序
+- 旧数据自动迁移（类别映射到新分类，字段补默认值），不改原文件
 
 ---
 
 ## 安装
 
-1. 下载上面的 `Workbench-0.1.23.dmg`
+1. 下载上面的 `Workbench-0.2.0.dmg`
 2. 打开 dmg，把「个人工作台」拖进「应用程序」
 3. 首次打开若提示「无法验证开发者」：右键点应用 → 打开（应用未做 Apple 公证）
 

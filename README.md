@@ -6,26 +6,23 @@
 
 | 项 | 值 |
 |---|---|
-| 版本 | **v0.4.6** |
-| build | 202611301751 |
+| 版本 | **v0.4.7** |
+| build | 202611301754 |
 | 发布日期 | 2026-11-30 |
-| 安装包 | [`Workbench-0.4.6.dmg`](https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.4.6.dmg)（约 2 MB） |
+| 安装包 | [`Workbench-0.4.7.dmg`](https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.4.7.dmg)（约 2 MB） |
 | 更新源 | `https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/appcast.xml` |
 
 ### 本次更新内容
 
-- 分类不再替客户假设产品线：「产品资料」下面是空的，用「新建」按自家产品加（如 影壁、风铃）
-- 归类改为让模型读内容：把文件名 + 正文节选 + 现有分类清单交给模型，由它判断归哪几类；
-  关键词匹配只作为没有模型时的文件名初判，并标注「建议复核」
-- 修掉「资质证书明明没内容却显示 1 个」：之前按正文里出现的词自动打标，误判的资料已全部作废重判
-- 窗口自适应：内容区不再限制 1400px，窗口拉宽后三栏跟着铺满；超宽屏左栏固定、右栏最多 400px
-- 退出前强制保存：安装新版时会先让页面把数据写盘再退出，避免打断时丢掉最后一批写入
+- 新增自动快照：改数据后每 5 分钟在本地留一份完整副本（两份轮转），
+  设置 → 数据管理里能看到快照时间和条目数，一键恢复
+- 快照只存在本机，不联网、不上传
 
 ---
 
 ## 安装
 
-1. 下载上面的 `Workbench-0.4.6.dmg`
+1. 下载上面的 `Workbench-0.4.7.dmg`
 2. 打开 dmg，把「个人工作台」拖进「应用程序」
 3. 首次打开若提示「无法验证开发者」：右键点应用 → 打开（应用未做 Apple 公证）
 

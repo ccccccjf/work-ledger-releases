@@ -6,24 +6,26 @@
 
 | 项 | 值 |
 |---|---|
-| 版本 | **v0.4.15** |
-| build | 202611301918 |
+| 版本 | **v0.4.16** |
+| build | 202611301934 |
 | 发布日期 | 2026-11-30 |
-| 安装包 | [`Workbench-0.4.15.dmg`](https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.4.15.dmg)（约 2 MB） |
+| 安装包 | [`Workbench-0.4.16.dmg`](https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.4.16.dmg)（约 2 MB） |
 | 更新源 | `https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/appcast.xml` |
 
 ### 本次更新内容
 
-- 修左栏分类树：之前分类按钮漏了层级样式，所有字号一样、缩进靠内边距硬撑，
-  长名字（一体化智慧安全运营平台）被截成「一体化智慧安…」
-- 现在按层级给字号和缩进，左栏加宽到 252px，实测所有产品名都能完整显示；
-  实在超长的仍然悬停看全称
+- 导入流程改成三步：**先全部放进「未归类」→ 逐份读正文建索引 → 自动生成摘要**，
+  索引和摘要都跑完才弹窗问「现在归类还是稍后」
+- 导入时不再按文件名/目录预先打分类标签，判断全部交给模型读内容，避免误标
+- 归类可以暂停：跑到一半按钮变成「暂停（12/98）」，点一下暂停、队列保留，再点接着跑
+- 归类完成弹结果：这次处理了多少份、还剩多少留在「未归类」
+- 顶部进度条显示「正在读取正文 37/98」，生成摘要时显示「摘要中」
 
 ---
 
 ## 安装
 
-1. 下载上面的 `Workbench-0.4.15.dmg`
+1. 下载上面的 `Workbench-0.4.16.dmg`
 2. 打开 dmg，把「个人工作台」拖进「应用程序」
 3. 首次打开若提示「无法验证开发者」：右键点应用 → 打开（应用未做 Apple 公证）
 

@@ -6,29 +6,22 @@
 
 | 项 | 值 |
 |---|---|
-| 版本 | **v0.4.13** |
-| build | 202611301900 |
+| 版本 | **v0.4.14** |
+| build | 202611301904 |
 | 发布日期 | 2026-11-30 |
-| 安装包 | [`Workbench-0.4.13.dmg`](https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.4.13.dmg)（约 2 MB） |
+| 安装包 | [`Workbench-0.4.14.dmg`](https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.4.14.dmg)（约 2 MB） |
 | 更新源 | `https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/appcast.xml` |
 
 ### 本次更新内容
 
-- 新增「导入文件夹」：选一个目录，递归导入里面的文档，保留相对路径用来识别
-  产品名和版本目录；不移动、不改名、不复制原文件
-- 左栏新增「未归类」入口：分不出来的一律留在那里，不再硬塞进「其他」；
-  「其他」这个兜底分类取消
-- 分类支持三级：自研产品 → 风铃 & 捕蝇草 → 1.0 / 2.0 / 2.1 / 2.2，
-  导入时按所在目录（…/2.1/…）自动落到对应版本；三级可以自己加
-- 分类选择规则调整：带子类的分类只作分组、不能直接勾；一个都不选就进「未归类」
-- 应用内放大预览：点资料详情的缩略图，直接在应用窗口里用系统 QuickLook 打开
-  （PDF、Word、PPT、Excel、图片都能看），不用跳出去
+- 新增的内置分类改为启动时补齐：升级完打开应用就有「风铃 & 捕蝇草 / 1.0、2.0、2.1、2.2」，
+  不用等进资料页
 
 ---
 
 ## 安装
 
-1. 下载上面的 `Workbench-0.4.13.dmg`
+1. 下载上面的 `Workbench-0.4.14.dmg`
 2. 打开 dmg，把「个人工作台」拖进「应用程序」
 3. 首次打开若提示「无法验证开发者」：右键点应用 → 打开（应用未做 Apple 公证）
 

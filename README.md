@@ -6,26 +6,25 @@
 
 | 项 | 值 |
 |---|---|
-| 版本 | **v0.1.21** |
-| build | 202611301330 |
+| 版本 | **v0.1.22** |
+| build | 202611301349 |
 | 发布日期 | 2026-11-30 |
-| 安装包 | [`Workbench-0.1.21.dmg`](https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.1.21.dmg)（约 2 MB） |
+| 安装包 | [`Workbench-0.1.22.dmg`](https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.1.22.dmg)（约 2 MB） |
 | 更新源 | `https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/appcast.xml` |
 
 ### 本次更新内容
 
-- 会议详情改成三个页签：智能纪要 / 时间轴 / 逐字稿，点着切换看，不再纵向堆三块
-  （页签上带数量：时间轴 8、逐字稿 204）
-- 录屏卡片移到右侧栏，跟在智能待办下面；右栏顺序＝智能待办 → 录屏
-- 「行动项」卡片改名为「智能待办」，内容直接取腾讯会议纪要里的 todos，
-  和腾讯会议 App 看到的一致；旧会议没有 todos 的，仍按原手工行动项显示
-- 纪要页签里不再重复列一遍待办，避免同一份内容出现两次
+- 左下角的更新按钮改成「有新版才出现」：平时隐藏，查到新版本才亮起；没有更新时不占位
+- 设置按钮图标从太阳换成齿轮
+- 修复模型接口填不进去的问题：地址、模型名、密钥输入后点一下框外内容就被清空
+  （原因是这三个框一失焦触发了全局设置保存 + 更新器回调重绘，而输入值还没入库就被旧值覆盖；
+  现在改成边输边存，失焦只保存自己的字段）
 
 ---
 
 ## 安装
 
-1. 下载上面的 `Workbench-0.1.21.dmg`
+1. 下载上面的 `Workbench-0.1.22.dmg`
 2. 打开 dmg，把「个人工作台」拖进「应用程序」
 3. 首次打开若提示「无法验证开发者」：右键点应用 → 打开（应用未做 Apple 公证）
 

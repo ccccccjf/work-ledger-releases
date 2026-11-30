@@ -6,22 +6,24 @@
 
 | 项 | 值 |
 |---|---|
-| 版本 | **v0.4.14** |
-| build | 202611301904 |
+| 版本 | **v0.4.15** |
+| build | 202611301918 |
 | 发布日期 | 2026-11-30 |
-| 安装包 | [`Workbench-0.4.14.dmg`](https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.4.14.dmg)（约 2 MB） |
+| 安装包 | [`Workbench-0.4.15.dmg`](https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.4.15.dmg)（约 2 MB） |
 | 更新源 | `https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/appcast.xml` |
 
 ### 本次更新内容
 
-- 新增的内置分类改为启动时补齐：升级完打开应用就有「风铃 & 捕蝇草 / 1.0、2.0、2.1、2.2」，
-  不用等进资料页
+- 修左栏分类树：之前分类按钮漏了层级样式，所有字号一样、缩进靠内边距硬撑，
+  长名字（一体化智慧安全运营平台）被截成「一体化智慧安…」
+- 现在按层级给字号和缩进，左栏加宽到 252px，实测所有产品名都能完整显示；
+  实在超长的仍然悬停看全称
 
 ---
 
 ## 安装
 
-1. 下载上面的 `Workbench-0.4.14.dmg`
+1. 下载上面的 `Workbench-0.4.15.dmg`
 2. 打开 dmg，把「个人工作台」拖进「应用程序」
 3. 首次打开若提示「无法验证开发者」：右键点应用 → 打开（应用未做 Apple 公证）
 

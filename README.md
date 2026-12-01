@@ -8,7 +8,7 @@
 |---|---|
 | 版本 | **v0.4.17** |
 | build | 202611301957 |
-| 发布日期 | 2026-11-30 |
+| 发布日期 | 2026-12-01 |
 | 安装包 | [`Workbench-0.4.17.dmg`](https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.4.17.dmg)（约 2 MB） |
 | 更新源 | `https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/appcast.xml` |
 

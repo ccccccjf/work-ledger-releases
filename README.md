@@ -6,24 +6,23 @@
 
 | 项 | 值 |
 |---|---|
-| 版本 | **v0.4.30** |
-| build | 202612021305 |
+| 版本 | **v0.4.31** |
+| build | 202612021321 |
 | 发布日期 | 2026-12-02 |
-| 安装包 | [`Workbench-0.4.30.dmg`](https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.4.30.dmg)（约 2 MB） |
+| 安装包 | [`Workbench-0.4.31.dmg`](https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.4.31.dmg)（约 2 MB） |
 | 更新源 | `https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/appcast.xml` |
 
 ### 本次更新内容
 
-- 相似文件 / 重复文件 / 格式副本 / 历史版本这个对比窗口改成按窗口自适应、高度固定，
-  不再因为某份文件摘要长一行就整体变高：预览图固定高度，下面的文字（名称、摘要、要点、索引）
-  在单独的区域里滚动，按钮始终贴在窗口底部
-- 换文件时窗口尺寸、按钮位置都不动，只有文字区内容变化
+- 对比窗口改成真正跟着主窗口走：宽 92vw、高 90vh（宽最大 1560），主窗口放大它就跟着变大，
+  缩小也跟着缩；依旧不随文件摘要长短变化
+- 左列宽度、预览高度也按窗口比例给（预览取 40vh），大窗口下预览看得更清楚
 
 ---
 
 ## 安装
 
-1. 下载上面的 `Workbench-0.4.30.dmg`
+1. 下载上面的 `Workbench-0.4.31.dmg`
 2. 打开 dmg，把「个人工作台」拖进「应用程序」
 3. 首次打开若提示「无法验证开发者」：右键点应用 → 打开（应用未做 Apple 公证）
 

@@ -3,14 +3,14 @@
     <channel>
         <title>个人工作台</title>
         <item>
-            <title>0.4.32</title>
-            <pubDate>Wed, 02 Dec 2026 13:50:40 +0800</pubDate>
-            <sparkle:version>202612021350</sparkle:version>
-            <sparkle:shortVersionString>0.4.32</sparkle:shortVersionString>
+            <title>0.4.33</title>
+            <pubDate>Wed, 02 Dec 2026 14:03:26 +0800</pubDate>
+            <sparkle:version>202612021403</sparkle:version>
+            <sparkle:shortVersionString>0.4.33</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <sparkle:releaseNotesLink>https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.4.32.md</sparkle:releaseNotesLink>
-            <enclosure url="https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.4.32.dmg" length="2120113" type="application/octet-stream" sparkle:edSignature="PlyFGydkaqxRNkut2hpIqNyho8Sb5pKUzt6ohnJ/8fnXKvH5Gg4KuuVaO/FDrOPkRulPGXrvVSDXKAs4+ZWVDw=="/>
+            <sparkle:releaseNotesLink>https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.4.33.md</sparkle:releaseNotesLink>
+            <enclosure url="https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.4.33.dmg" length="2121833" type="application/octet-stream" sparkle:edSignature="JpUyXUT0IpfjrhyrtoS1lAG8Nds2dW1AArS/DZDAHZENn+s2+bolB3NijFwi6oGyevurgfgegWha9eoo4mgOCQ=="/>
         </item>
     </channel>
 </rss>

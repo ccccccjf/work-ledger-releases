@@ -6,27 +6,21 @@
 
 | 项 | 值 |
 |---|---|
-| 版本 | **v0.4.35** |
-| build | 202612021500 |
+| 版本 | **v0.4.37** |
+| build | 202612021627 |
 | 发布日期 | 2026-12-02 |
-| 安装包 | [`Workbench-0.4.35.dmg`](https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.4.35.dmg)（约 2 MB） |
+| 安装包 | [`Workbench-0.4.37.dmg`](https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.4.37.dmg)（约 2 MB） |
 | 更新源 | `https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/appcast.xml` |
 
 ### 本次更新内容
 
-- 查清「库是空的却报 98 份重复」：库里的记录其实还在，只是左栏选中的分类被删掉了，
-  列表按不存在的分类过滤，看着像 0 份。现在分类失效会自动回到「全部资料」，不会再显示成空库
-- 删除分类时连带把左栏选中项复位（含它下面的子分类），避免停留在已不存在的分类上
-- 查重弹窗加了两个信息：库里现有多少份资料；重复里多少是「同一路径已存在」、多少是「内容相同」，
-  一眼能看出是库里真有记录还是判断错了
-- 点「确认导入」时按当前库再复核一遍：库里已经没有的记录不再跳过（清空过资料的情况）
-- 「清空资料」后校验本地存储确实写进去了，写失败会明确提示「库里还有 N 条记录」，不再假装清空
+（本次未写更新说明，见 CHANGELOG.md）
 
 ---
 
 ## 安装
 
-1. 下载上面的 `Workbench-0.4.35.dmg`
+1. 下载上面的 `Workbench-0.4.37.dmg`
 2. 打开 dmg，把「个人工作台」拖进「应用程序」
 3. 首次打开若提示「无法验证开发者」：右键点应用 → 打开（应用未做 Apple 公证）
 

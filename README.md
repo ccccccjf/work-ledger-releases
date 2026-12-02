@@ -7,14 +7,16 @@
 | 项 | 值 |
 |---|---|
 | 版本 | **v0.4.37** |
-| build | 202612021627 |
+| build | 202612021629 |
 | 发布日期 | 2026-12-02 |
 | 安装包 | [`Workbench-0.4.37.dmg`](https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.4.37.dmg)（约 2 MB） |
 | 更新源 | `https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/appcast.xml` |
 
 ### 本次更新内容
 
-（本次未写更新说明，见 CHANGELOG.md）
+- 修资料列表行的排版：文件名后面的「历史版本 / 另有 N 份重复 / 已过期」等标签现在紧贴文件名，
+  「✦ 归类」按钮固定在最右边，不再出现标签跑到中间、两者之间空一大截的情况
+- 文件名过长时依然省略号截断，标签和按钮不会被挤掉
 
 ---
 

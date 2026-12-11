@@ -6,23 +6,26 @@
 
 | 项 | 值 |
 |---|---|
-| 版本 | **v0.4.41** |
-| build | 202612111426 |
+| 版本 | **v0.4.42** |
+| build | 202612111710 |
 | 发布日期 | 2026-12-11 |
-| 安装包 | [`Workbench-0.4.41.dmg`](https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.4.41.dmg)（约 2 MB） |
+| 安装包 | [`Workbench-0.4.42.dmg`](https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/Workbench-0.4.42.dmg)（约 2 MB） |
 | 更新源 | `https://raw.githubusercontent.com/ccccccjf/work-ledger-releases/main/appcast.xml` |
 
 ### 本次更新内容
 
-- 安装包内的示例文案、分类兜底关键词也改成通用占位（如「产品 A」「某客户」「某集团某分公司」），
-  代码和示例里不再出现具体产品名、客户名；分类判断逻辑不变，仍以目录和模型结果为准
-- 与此配套的检查脚本也覆盖源码：打包前扫一遍 assets 下的 js/html，命中业务名称同样中止发布
+- 修「AI 摘要」进度显示成 (85/0)：总数之前只有批量入口才会设置，单份或索引后自动入队时一直是 0。
+  现在按「已完成 + 队列剩余 + 当前这份」实时计算，显示为 (3/85) 这种正常形式
+- 「版本与更新 → 本版更新内容」重做：
+  - 按版本分块显示，当前版本默认展开并标记「当前版本」，历史版本折叠着，点一下就能看
+  - 正文自动换行，长句子不再冲出弹窗右边界；内容多时在弹窗内滚动
+- 批量摘要先把整批排进队列再开跑，进度条一开始就是 1/N，不会先闪一下 1/1
 
 ---
 
 ## 安装
 
-1. 下载上面的 `Workbench-0.4.41.dmg`
+1. 下载上面的 `Workbench-0.4.42.dmg`
 2. 打开 dmg，把「个人工作台」拖进「应用程序」
 3. 首次打开若提示「无法验证开发者」：右键点应用 → 打开（应用未做 Apple 公证）
 
